@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c0c0c">
+  <meta name="description" content="Personal portfolio of an IT student interested in programming and technology.">
+  <title>TUCCI GIOSUE — IT Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="navbar">
+    
+    <a class="logo" href="#home">TUCCI<span>GIOSUE'</span><i>.</i></a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home" data-en="Home" data-it="Home">Home</a>
+      <a href="#about" data-en="About" data-it="Chi sono">About</a>
+      <a href="#skills" data-en="Skills" data-it="Competenze">Skills</a>
+      <a href="#projects" data-en="Projects" data-it="Progetti">Projects</a>
+      <a href="#contact" data-en="Contact" data-it="Contatti">Contact</a>
+    </nav>
+
+    <button class="lang-btn" id="language-btn" type="button" aria-label="Switch language">IT</button>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span>
+          <span data-en="IT STUDENT · ALWAYS LEARNING" data-it="STUDENTE IT · SEMPRE IN APPRENDIMENTO">IT STUDENT · ALWAYS LEARNING</span>
+        </p>
+
+        <h1>
+          <span data-en="Building my" data-it="Costruisco il mio">Building my</span>
+          <span class="accent-line" data-en="place in tech." data-it="spazio nel tech.">place in tech.</span>
+        </h1>
+
+        <p class="hero-description"
+           data-en="I'm an IT student exploring programming, software and the systems behind the digital world. This is where I share what I'm learning and building."
+           data-it="Sono uno studente di informatica e sto esplorando programmazione, software e sistemi alla base del mondo digitale. Qui condivido ciò che studio e realizzo.">
+          I'm an IT student exploring programming, software and the systems behind the digital world. This is where I share what I'm learning and building.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">
+            <span data-en="Explore projects" data-it="Scopri i progetti">Explore projects</span><span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-quiet" href="#about" data-en="More about me" data-it="Più su di me">More about me</a>
+        </div>
+
+        <div class="hero-meta">
+          <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <span class="meta-divider"></span>
+          <span data-en="Based in Italy" data-it="Dall'Italia">Based in Italy</span>
+        </div>
+      </div>
+
+      <aside class="terminal" aria-label="Code terminal decoration">
+        <div class="terminal-top">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <span class="terminal-title">profile.js</span>
+          <span class="terminal-status">● ONLINE</span>
+        </div>
+        <div class="terminal-code">
+          <div><span class="line-no">01</span><span class="syntax-purple">const</span> <span class="syntax-blue">developer</span> = {</div>
+          <div><span class="line-no">02</span>&nbsp;&nbsp;name: <span class="syntax-green">"TUCCI GIOSUE'"</span>,</div>
+          <div><span class="line-no">03</span>&nbsp;&nbsp;role: <span class="syntax-green">"IT Student"</span>,</div>
+          <div><span class="line-no">04</span>&nbsp;&nbsp;interests: [</div>
+          <div><span class="line-no">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="syntax-green">"Programming"</span>,</div>
+          <div><span class="line-no">06</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="syntax-green">"Linux"</span>,</div>
+          <div><span class="line-no">07</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="syntax-green">"Technology"</span>,</div>
+          <div><span  class="line-no">08</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="syntax-green">"CyberSec"</span></div>
+          <div><span class="line-no">09</span>&nbsp;&nbsp;]</div>
+          <div><span class="line-no">10</span>};</div>
+          <div class="terminal-output"><span class="terminal-prompt">➜</span> <span id="typed-command">npm run create</span><span class="typing-cursor"></span></div>
+          <p class="terminal-comment">// <span data-en="learning by building, one project at a time." data-it="imparare costruendo, un progetto alla volta.">learning by building, one project at a time.</span></p>
+        </div>
+      </aside>
+      <a class="scroll-hint" href="#about"><span></span><span data-en="SCROLL TO EXPLORE" data-it="SCORRI PER ESPLORARE">SCROLL TO EXPLORE</span></a>
+    </section>
+
+    <section class="content-section section-wrap reveal" id="about">
+      <div class="section-heading">
+        <span class="section-index">01 /</span>
+        <p class="section-kicker" data-en="A QUICK INTRODUCTION" data-it="UNA BREVE PRESENTAZIONE">A QUICK INTRODUCTION</p>
+      </div>
+      <div class="about-layout">
+        <h2 data-en="Curious by nature.<br>Technical by choice." data-it="Curioso per natura.<br>Informatico per scelta.">Curious by nature.<br>Technical by choice.</h2>
+        <div class="about-copy">
+          <p data-en="I'm studying IT and developing my skills one step at a time. I enjoy understanding how things work, solving problems and turning ideas into practical projects."
+             data-it="Studio informatica e sviluppo le mie competenze un passo alla volta. Mi piace capire come funzionano le cose, risolvere problemi e trasformare le idee in progetti concreti.">
+            I'm studying IT and developing my skills one step at a time. I enjoy understanding how things work, solving problems and turning ideas into practical projects.
+          </p>
+          <p class="muted-copy" data-en="This portfolio is a growing collection of my experiments, school projects and personal work."
+             data-it="Questo portfolio è una raccolta in evoluzione dei miei esperimenti, progetti scolastici e lavori personali.">
+            This portfolio is a growing collection of my experiments, school projects and personal work.
+          </p>
+          <a class="text-link" href="#projects"><span data-en="See what I'm working on" data-it="Guarda cosa sto realizzando">See what I'm working on</span> ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap reveal" id="skills">
+      <div class="section-heading">
+        <span class="section-index">02 /</span>
+        <p class="section-kicker" data-en="TOOLS & TECHNOLOGIES" data-it="STRUMENTI E TECNOLOGIE">TOOLS & TECHNOLOGIES</p>
+      </div>
+      <div class="section-title-row">
+        <h2 data-en="What I'm learning." data-it="Cosa sto imparando.">What I'm learning.</h2>
+        <p data-en="A snapshot of my current toolkit." data-it="Una panoramica delle tecnologie che sto studiando.">A snapshot of my current toolkit.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-code">01</span><div><h3>Python</h3><p data-en="Programming & scripting" data-it="Programmazione e scripting">Programming & scripting</p></div><span class="skill-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-code">02</span><div><h3>Java</h3><p data-en="Object-oriented programming" data-it="Programmazione a oggetti">Object-oriented programming</p></div><span class="skill-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-code">03</span><div><h3>HTML / CSS</h3><p data-en="Web structure & styling" data-it="Struttura e stile web">Web structure & styling</p></div><span class="skill-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-code">04</span><div><h3>JavaScript</h3><p data-en="Web interactivity" data-it="Interattività web">Web interactivity</p></div><span class="skill-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-code">05</span><div><h3>Linux</h3><p data-en="Systems & command line" data-it="Sistemi e riga di comando">Systems & command line</p></div><span class="skill-arrow">↗</span></article>
+        <article class="skill-card"><span class="skill-code">06</span><div><h3>Git / GitHub</h3><p data-en="Version control & collaboration" data-it="Controllo versione e collaborazione">Version control & collaboration</p></div><span class="skill-arrow">↗</span></article>
+      </div>
+      <p class="small-note" data-en="Skills are a work in progress — I'm always learning." data-it="Le competenze sono in continua evoluzione: c'è sempre qualcosa da imparare.">Skills are a work in progress — I'm always learning.</p>
+    </section>
+
+    <section class="content-section section-wrap reveal" id="projects">
+      <div class="section-heading">
+        <span class="section-index">03 /</span>
+        <p class="section-kicker" data-en="SELECTED WORK" data-it="PROGETTI SELEZIONATI">SELECTED WORK</p>
+      </div>
+      <div class="section-title-row">
+        <h2 data-en="Things I've built." data-it="Cose che ho realizzato.">Things I've built.</h2>
+        <p data-en="Small steps, real projects." data-it="Piccoli passi, progetti concreti.">Small steps, real projects.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- PERSONALIZE: replace these example cards with real projects and repository links -->
+        <article class="project-card">
+          <div class="project-top"><span>PROJECT_01</span><span class="project-symbol">⌘</span></div>
+          <h3 data-en="Web experiments" data-it="Esperimenti web">Web experiments</h3>
+          <p data-en="Web pages and interfaces built while learning HTML, CSS and JavaScript."
+             data-it="Pagine web e interfacce realizzate mentre studio HTML, CSS e JavaScript.">Web pages and interfaces built while learning HTML, CSS and JavaScript.</p>
+          <div class="project-bottom"><span>HTML · CSS · JS</span><a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer" aria-label="Open web experiments on GitHub">View on GitHub ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span>PROJECT_02</span><span class="project-symbol">{ }</span></div>
+          <h3 data-en="Python projects" data-it="Progetti Python">Python projects</h3>
+          <p data-en="Small applications, scripts and experiments written in Python."
+             data-it="Piccole applicazioni, script ed esperimenti realizzati in Python.">Small applications, scripts and experiments written in Python.</p>
+          <div class="project-bottom"><span>PYTHON</span><a href="https://github.com/gioyuc580-boop/Blackjack" target="_blank" rel="noreferrer" aria-label="Open Python projects on GitHub">View on GitHub ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span>PROJECT_03</span><span class="project-symbol">⌁</span></div>
+          <h3 data-en="Arduino lab" data-it="Laboratorio Arduino">Arduino lab</h3>
+          <p data-en="Electronics experiments and microcontroller projects."
+             data-it="Esperimenti di elettronica e progetti con microcontrollori.">Electronics experiments and microcontroller projects.</p>
+          <div class="project-bottom"><span>ARDUINO · C++</span><a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer" aria-label="Open Arduino projects on GitHub">View on GitHub ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap reveal" id="contact">
+      <div>
+        <span class="section-index">04 / CONTACT</span>
+        <h2 data-en="Have a project in mind?" data-it="Hai un progetto in mente?">Have a project in mind?</h2>
+        <p data-en="You can find my code and experiments on GitHub." data-it="Puoi trovare il mio codice e i miei esperimenti su GitHub.">You can find my code and experiments on GitHub.</p>
+      </div>
+      <a class="button button-primary" href="https://github.com/gioyuc580-boop?tab=overview&from=2026-12-01&to=2026-12-02" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> GIOSUE' TUCCI</span>
+    <span data-en="Designed & built with curiosity." data-it="Progettato e realizzato con curiosità.">Designed & built with curiosity.</span>
+    <a href="#home" data-en="Back to top ↑" data-it="Torna su ↑">Back to top ↑</a>
+  </footer>
+</body>
+</html>
